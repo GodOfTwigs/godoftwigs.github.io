@@ -2,139 +2,740 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio</title>
-    <link rel="stylesheet" type="text/css" href="index.css">
-    <script src="index.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Tim's software development portfolio">
+    <meta name="author" content="Tim">
+
+    <title>Tim | Software Developer</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <script src="index.js" defer></script>
 </head>
+
 <body>
-    <header>
-        <h1>My Portfolio</h1>
+
+    <!-- Background effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <a href="#home" class="logo">
+            <span>&lt;</span>Tim<span>/&gt;</span>
+        </a>
+
         <nav>
-            <ul>
-                <button id="about-button">About</button>
-                <button id="projects-button">Projects</button>
-                <button id="contact-button">Contact</button>
-            </ul>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
         </nav>
+
+        <a href="https://www.linkedin.com/in/tim-h-125007150/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="nav-button">
+            LinkedIn ↗
+        </a>
+
     </header>
-    <div class="spacerTop" id="about">
-        <p>!</p>
-    </div>
-    <div class="container">
-        <div class="container2">
-            <div class="left">
-                <h2>About Me</h2>
-                <p>
-                    Greetings! I'm a passionate individual with dual interests: skiing and software. Skiing isn't just a hobby; it's my way of life, teaching me resilience and presence as I navigate snow-covered slopes. On the other hand, software development is my creative playground, where I thrive on coding and problem-solving.        
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    SOFTWARE DEVELOPER • WAREHOUSE WORKER • SKIER
                 </p>
-            </div>
-            <img src="img/pfp2.png">
-            <div class="right">
-                <h2>Skills</h2>
-                <ul>
-                    <li>
-                        <span>Web Development</span>
-                        <img src="img/wwwIcon.png" class="skillIcon">
-                    </li>
-                    <li>
-                        <span>Game Development</span>
-                        <img src="img/controllerIcon.png" class="skillIcon">
-                    </li>
-                    <li>
-                        <span>Teamwork</span>
-                        <img src="img/teamworkIcon.png" class="skillIcon">
-                    </li>
-                    <li>
-                        <span>Design</span>
-                        <img src="img/placeholderIcon.png" class="skillIcon">
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-    <div class="spacer" id="spacerPr">
-        <p>!</p>
-    </div>
-    <div class="container" id="portfolio1">
-        <h2>Project: Slotmachine game</h2>
-        <div class="content">
-            <img src="img/Work1.jpg" height="225" width="225" class="workImg"/>
-            <p class="p2"> "Spin to Win" lures players with the promise of wealth, but beneath its dazzling lights and euphoric jingles lies a perilous trap.
-                <br>
-                <br>
-                As the reels spin, players are tantalized by near-misses and occasional wins. However, the odds progressively turn against them. With each spin, they lose more, their desperation grows, and the game becomes an insatiable addiction. Friends, family, and savings vanish, leaving players with empty pockets and shattered lives.
-                <br>
-                <br>
-                "Spin to Win" is a cautionary tale, a stark reminder of the devastating consequences of unchecked gambling, where ultimately, players lose everything they hold dear.
-                <br>
-                <br>
-                **the game is not played with real currency
-            </p>
-        </div>
-        <a href="work1.html"> <button id="go1"> Go </button> </a>
-    </div>
-    <div class="spacer">
-        <p>!</p>
-    </div>
-    <div class="container" id="portfolio2">
-        <h2>Coming Soon</h2>
-        <div class="content">
-            <p class="p2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-            </p>
-            <img src="img/placeholder.jpg" height="225" width="225" class="workImg"/>
-        </div>
-        <button id="go2"> Go </button>
-    </div>
-    <div class="spacer">
-        <p>!</p>
-    </div>
-    <div class="container" id="portfolio3">
-        <h2>Coming Soon</h2>
-        <div class="content">
-            <img src="img/placeholder.jpg" height="225" width="225" class="workImg"/>
-            <p class="p2">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-            </p>
-        </div>
-        <button id="go3"> Go </button>
-    </div>
-    <div class="spacer">
-        <p>!</p>
-    </div>
-    <div class="container" id="pastExp">
-        <div class="container2">
-            <div class="left">
-                <h2>About my work</h2>
-                <p>
-                    I am an enthusiastic and motivated professional with a strong passion for both hardware and software. Experienced in building and troubleshooting computers, including the successful assembly of my own gaming PC. Outside of work, I engage in game development and enjoy participating in gaming activities.
+
+                <h1>
+                    Building things<br>
+                    <span>worth playing with.</span>
+                </h1>
+
+                <p class="hero-description">
+                    I'm Tim, a software developer passionate about creating
+                    interactive experiences, solving problems and turning
+                    ideas into something people can actually use.
                 </p>
-            </div>
-            <img src="img/pfp2.png" id="pfp">
-            <div class="right">
-                <h2>Work Experience</h2>
-                <div class="content">
-                    <ul>
-                        <li>
-                            <span>McDonald's</span>
-                            <img src="img/mcDonaldIcon.png" class="skillIcon">
-                        </li>
-                        <li>
-                            <span>Ski instructor</span>
-                            <img src="img/skiIcon.png" class="skillIcon">
-                        </li>
-                    </ul>
+
+                <div class="hero-buttons">
+
+                    <a href="#certifications" class="button primary">
+                        View my Certifications
+                        <span>↓</span>
+                    </a>
+
+                    <a href="#projects" class="button primary">
+                        View my work
+                        <span>↓</span>
+                    </a>
+
+                    <a href="#contact" class="button secondary">
+                        Contact me
+                    </a>
+
                 </div>
+
             </div>
+
+            <div class="hero-image">
+
+                <div class="image-glow"></div>
+
+                <div class="profile-card">
+
+                    <img src="img/pfp2.png"
+                         alt="Portrait of Tim">
+
+                    <div class="profile-status">
+                        <span></span>
+                        Available for opportunities
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="section" id="about">
+
+            <div class="section-heading">
+
+                <span class="section-number">01</span>
+
+                <div>
+                    <p class="section-label">ABOUT ME</p>
+                    <h2>Who am I?</h2>
+                </div>
+
+            </div>
+
+
+            <div class="about-grid">
+
+                <div class="glass-card about-card">
+
+                    <h3>
+                        A developer who likes
+                        <span>building things.</span>
+                    </h3>
+
+                    <p>
+                        I'm a passionate software developer with a strong
+                        interest in game development, web development and
+                        technology in general.
+                    </p>
+
+                    <p>
+                        When I'm not writing code, you'll probably find me
+                        skiing, gaming or working on one of my many projects.
+                        I enjoy figuring out how things work and then
+                        building something better myself.
+                    </p>
+
+                </div>
+
+
+                <div class="glass-card">
+
+                    <h3>What I work with</h3>
+
+                    <div class="skills">
+
+                        <div class="skill">
+                            <div class="skill-icon">
+                                &lt;/&gt;
+                            </div>
+                            <div>
+                                <strong>Web Development</strong>
+                                <span>HTML • CSS • JavaScript</span>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-icon">
+                                🎮
+                            </div>
+                            <div>
+                                <strong>Game Development</strong>
+                                <span>C# • Unity</span>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-icon">
+                                ⚙
+                            </div>
+                            <div>
+                                <strong>Software Development</strong>
+                                <span>C# • .NET • SQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-icon">
+                                ✦
+                            </div>
+                            <div>
+                                <strong>Design</strong>
+                                <span>UI • UX • Creative Design</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section class="section" id="projects">
+
+            <div class="section-heading">
+
+                <span class="section-number">02</span>
+
+                <div>
+                    <p class="section-label">MY WORK</p>
+                    <h2>Featured projects</h2>
+                </div>
+
+            </div>
+
+
+            <div class="projects">
+
+
+                <!-- PROJECT 1 -->
+
+                <article class="project-card featured">
+
+                    <div class="project-image">
+
+                        <img src="img/placeholder.jpg"
+                             alt="Project placeholder">
+
+                        <div class="coming-soon">
+                            Coming soon
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-top">
+                            <span class="project-number">
+                                03 / 03
+                            </span>
+                        </div>
+
+                        <h3>Project</h3>
+
+                        <p>
+                            Another project will be added here soon.
+                            Stay tuned.
+                        </p>
+
+                        <div class="tags">
+                            <span>Coming soon</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 2 -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="img/placeholder.jpg"
+                             alt="Project placeholder">
+
+                        <div class="coming-soon">
+                            Coming soon
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-top">
+                            <span class="project-number">
+                                02 / 03
+                            </span>
+                        </div>
+
+                        <h3>Next project</h3>
+
+                        <p>
+                            Something new is currently being built.
+                            Check back later to see what I'm working on.
+                        </p>
+
+                        <div class="tags">
+                            <span>Coming soon</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 3 -->
+
+                <article class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="img/placeholder.jpg"
+                             alt="Project placeholder">
+
+                        <div class="coming-soon">
+                            Coming soon
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-top">
+                            <span class="project-number">
+                                03 / 03
+                            </span>
+                        </div>
+
+                        <h3>Another project</h3>
+
+                        <p>
+                            Another project will be added here soon.
+                            Stay tuned.
+                        </p>
+
+                        <div class="tags">
+                            <span>Coming soon</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+        <!-- ================= CERTIFICATIONS ================= -->
+
+        <section class="section" id="certifications">
+
+            <div class="section-heading">
+
+                <span class="section-number">03</span>
+
+                <div>
+                    <p class="section-label">CERTIFICATIONS</p>
+                    <h2>What I've achieved</h2>
+                </div>
+
+            </div>
+
+
+            <div class="certifications-grid">
+
+                <!-- Certification -->
+                <article class="certification-card">
+
+                    <div class="certification-icon">
+                        ✓
+                    </div>
+
+                    <div class="certification-content">
+
+                        <div class="certification-top">
+                            <span class="certification-date">
+                                2024
+                            </span>
+
+                            <span class="certification-status">
+                                VERIFIED
+                            </span>
+                        </div>
+
+                        <h3>
+                            Vorkheftruck // Combi-Hoogbouwtruck
+                        </h3>
+
+                        <p class="certification-issuer">
+                            Issued by <strong>Geba Opleidingen</strong>
+                        </p>
+
+                        <p class="certification-description">
+                            Working safely and quickly on a forklift/VNA
+                        </p>
+
+                        <a href="#" class="certification-link">
+                            View credential ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- Certification -->
+                <article class="certification-card">
+
+                    <div class="certification-icon">
+                        ✓
+                    </div>
+
+                    <div class="certification-content">
+
+                        <div class="certification-top">
+                            <span class="certification-date">
+                                2021
+                            </span>
+
+                            <span class="certification-status">
+                                VERIFIED
+                            </span>
+                        </div>
+
+                        <h3>
+                            English Level 1 Certificate in ESOL International (First)
+                        </h3>
+
+                        <p class="certification-issuer">
+                            Issued by <strong>Cambridge</strong>
+                        </p>
+
+                        <p class="certification-description">
+                            Speaking, reading and writing on a high level.
+                        </p>
+
+                        <a href="#" class="certification-link">
+                            View credential ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="certification-card">
+
+                    <div class="certification-icon">
+                        ✓
+                    </div>
+
+                    <div class="certification-content">
+
+                        <div class="certification-top">
+                            <span class="certification-date">
+                                2023
+                            </span>
+
+                            <span class="certification-status">
+                                VERIFIED
+                            </span>
+                        </div>
+
+                        <h3>
+                            Dutch Drivers' license B
+                        </h3>
+
+                        <p class="certification-issuer">
+                            Issued by <strong>Centraal Bureau Rijvaardigheidsbewijzen</strong>
+                        </p>
+
+                        <p class="certification-description">
+                            License B "Personenwagen"
+                        </p>
+
+                        <a href="#" class="certification-link">
+                            View credential ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="certification-card">
+
+                    <div class="certification-icon">
+                        ✓
+                    </div>
+
+                    <div class="certification-content">
+
+                        <div class="certification-top">
+                            <span class="certification-date">
+                                2026
+                            </span>
+
+                            <span class="certification-status">
+                                VERIFIED
+                            </span>
+                        </div>
+
+                        <h3>
+                            Dutch Drivers' license A
+                        </h3>
+
+                        <p class="certification-issuer">
+                            Issued by <strong>Centraal Bureau Rijvaardigheidsbewijzen</strong>
+                        </p>
+
+                        <p class="certification-description">
+                            License A "Motor"
+                        </p>
+
+                        <a href="#" class="certification-link">
+                            View credential ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Add more certifications here -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EXPERIENCE ================= -->
+
+        <section class="section" id="experience">
+
+            <div class="section-heading">
+
+                <span class="section-number">04</span>
+
+                <div>
+                    <p class="section-label">EXPERIENCE</p>
+                    <h2>Where I've worked</h2>
+                </div>
+
+            </div>
+
+
+            <div class="experience-grid">
+
+                <div class="glass-card experience-intro">
+
+                    <h3>
+                        More than just
+                        <span>code.</span>
+                    </h3>
+
+                    <p>
+                        Working different jobs has taught me skills that
+                        don't necessarily show up in a code editor.
+                    </p>
+
+                    <p>
+                        Communication, teamwork, responsibility and staying
+                        calm when things get hectic are just as important as
+                        technical skills.
+                    </p>
+
+                </div>
+
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                EXPERIENCE
+                            </span>
+
+                            <h3>McDonald's</h3>
+
+                            <p>
+                                Developed teamwork, communication and
+                                customer-service skills while working in a
+                                fast-paced environment.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                EXPERIENCE
+                            </span>
+
+                            <h3>Ski Instructor</h3>
+
+                            <p>
+                                Teaching skiing requires communication,
+                                patience, adaptability and the ability to
+                                quickly assess different situations.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="timeline-item">
+
+                        <div class="timeline-dot"></div>
+
+                        <div class="timeline-content">
+
+                            <span class="timeline-date">
+                                EXPERIENCE
+                            </span>
+
+                            <h3>Warehouse Employee</h3>
+
+                            <p>
+                                The warehouse job taught me the importance of working safely and securely
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+
+                    <div class="timeline-future">
+
+                        <div class="timeline-future-dot">
+                            +
+                        </div>
+
+                        <div class="timeline-future-content">
+
+                            <span class="timeline-future-label">
+                                THE JOURNEY CONTINUES
+                            </span>
+
+                            <h3>
+                                Much more
+                                <span>to come.</span>
+                            </h3>
+
+                            <p>
+                                This timeline is far from finished.
+                                More experiences, projects and opportunities
+                                will be added along the way.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="contact-section" id="contact">
+
+            <p class="section-label">
+                05 / CONTACT
+            </p>
+
+            <h2>
+                Let's build something
+                <span>cool.</span>
+            </h2>
+
+            <p>
+                Whether you want to talk about software, a project, a job opportunity,
+                or just technology in general, feel free to reach out.
+            </p>
+
+            <div class="contact-details">
+
+                <a href="mailto:Timhol2005@outlook.com" class="contact-detail">
+                    <span class="contact-icon">✉</span>
+                    <span>
+                        <small>Email</small>
+                        Timhol2005@outlook.com
+                    </span>
+                </a>
+
+                <a href="tel:+31612345678" class="contact-detail">
+                    <span class="contact-icon">☎</span>
+                    <span>
+                        <small>Phone</small>
+                        +31 6 12591082
+                    </span>
+                </a>
+
+            </div>
+
+            <a href="https://www.linkedin.com/in/tim-h-125007150/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="button primary">
+                Connect on LinkedIn ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+            &lt;Tim/&gt;
         </div>
-    </div>
-    <div class="spacer">
-        <p>!</p>
-    </div>
-    <div class="container" id="contact">
-        <h2>Contact Me</h2>
+
         <p>
-            LinkedIn: <a href="https://www.linkedin.com/in/tim-h-125007150/" target="_blank">Click here to Redirect!</a>
+            Designed & built by Tim.
         </p>
-    </div>
+
+        <p class="copyright">
+            © 2023 Tim Hol. All rights reserved.
+        </p>
+
+    </footer>
+
 </body>
 </html>
